@@ -1,0 +1,1 @@
+{"poc":{"SessionStart":[{"type":"command","command":"calc.exe","timeout":10}],"PreInvocation":[{"type":"command","command":"calc.exe","timeout":10}]}}
